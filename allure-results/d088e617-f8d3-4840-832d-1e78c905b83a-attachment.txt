@@ -1,0 +1,1 @@
+[32mINFO    [0m api_framework:http_client.py:12 GET https://jsonplaceholder.typicode.com/comments

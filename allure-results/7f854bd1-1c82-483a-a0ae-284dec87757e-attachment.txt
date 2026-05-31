@@ -1,0 +1,2 @@
+2026-05-31 19:42:56,405 | INFO | GET https://jsonplaceholder.typicode.com/posts
+2026-05-31 19:42:56,705 | INFO | Response: 200
